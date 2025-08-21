@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: rag-poc
+Version: 0.1.0
+Summary: Local RAG POC with FAISS + BART + Streamlit
+Author: Your Name
+Requires-Python: >=3.10
+Requires-Dist: streamlit>=1.31
+Requires-Dist: sentence-transformers>=3.0.0
+Requires-Dist: transformers>=4.43
+Requires-Dist: torch>=2.1
+Requires-Dist: faiss-cpu>=1.7.4
+Requires-Dist: pymupdf>=1.23
+Requires-Dist: pypdf2>=3.0
+Requires-Dist: pandas>=2.2
+Requires-Dist: numpy>=1.26
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: pytest>=7.0

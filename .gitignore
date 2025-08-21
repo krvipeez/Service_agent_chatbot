@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+data/
+models_cache/
+faiss_pages.index
+faiss_pages.meta.pkl
+uploads/
+.DS_Store

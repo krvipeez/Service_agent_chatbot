@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-poc"
+version = "0.1.0"
+description = "Local RAG POC with FAISS + BART + Streamlit"
+authors = [{ name = "Your Name" }]
+requires-python = ">=3.10"
+dependencies = [
+  "streamlit>=1.31",
+  "sentence-transformers>=3.0.0",
+  "transformers>=4.43",
+  "torch>=2.1",
+  "faiss-cpu>=1.7.4",
+  "pymupdf>=1.23",
+  "pypdf2>=3.0",
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "python-dotenv>=1.0",
+  "pytest>=7.0",
+]
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

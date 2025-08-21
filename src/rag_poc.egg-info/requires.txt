@@ -1,0 +1,11 @@
+streamlit>=1.31
+sentence-transformers>=3.0.0
+transformers>=4.43
+torch>=2.1
+faiss-cpu>=1.7.4
+pymupdf>=1.23
+pypdf2>=3.0
+pandas>=2.2
+numpy>=1.26
+python-dotenv>=1.0
+pytest>=7.0
